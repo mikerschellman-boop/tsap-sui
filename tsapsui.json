@@ -1,131 +1,141 @@
 {
-  "issue_date": "2026-12-13",
-  "updated": "2026-12-13",
+  "issue_date": "2026-12-20",
+  "updated": "2026-12-20",
   "sections": {
     "complexity": [
       {
         "source": "Santa Fe Institute",
-        "title": "SFI welcomes Postdoctoral Fellow Kayla Hale",
-        "url": "https://www.santafe.edu/news-center/news/sfi-welcomes-postdoctoral-fellow-kayla-hale",
+        "title": "Innovation and cultural evolution form a feedback loop",
+        "url": "https://www.santafe.edu/news-center/news/Innovation-cultural-evolution-form-feedback-loop",
         "archive": false,
-        "date": "2026-12-13"
+        "date": "2026-12-20"
+      },
+      {
+        "source": "The Self-Organizing Universe",
+        "author": "Francis Heylighen",
+        "title": "AI proving mathematical theorems is nothing new",
+        "url": "https://francisheylighen.substack.com/p/ai-proving-mathematical-theorems",
+        "published_date": "Mon, 23 Nov 2026 22:53:58 GMT",
+        "summary": "The proof of the Riemann conjecture is not evidence of an imminent Singularity",
+        "archive": false,
+        "date": "2026-12-20"
       }
     ],
     "taiji": [
       {
         "source": "Taijiquan Journal",
-        "title": "Book Review: In the Presence of Cheng Man-Ch'ing",
-        "url": "https://taijiquanjournal.blogspot.com/2020/05/book-review-in-presence-of-cheng-man.html",
-        "published_date": "Fri, 15 May 2020 00:25:00 +0000",
+        "title": "World Tai Chi Day 2020",
+        "url": "https://taijiquanjournal.blogspot.com/2020/04/world-tai-chi-day-2020.html",
+        "published_date": "Sat, 25 Apr 2020 14:47:00 +0000",
         "summary": null,
         "archive": false,
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       },
       {
         "source": "Slow Peace",
         "author": "Morgan Buchanan",
-        "title": "Thoughts About Opposite Side Form Practice",
-        "url": "https://morganbuchanan.substack.com/p/thoughts-about-opposite-side-form",
-        "published_date": "Wed, 09 Dec 2026 16:16:49 GMT",
-        "summary": "MID-WEEK INSPIRATION FOR PAID SUBSCRIBERS",
-        "access": "subscription",
+        "title": "Slow Peace Issue #33: Holiday Tao: How to Escape The Festive Season’s Anxiety Traps and Pitfalls",
+        "url": "https://morganbuchanan.substack.com/p/slow-peace-issue-33-holiday-tao-how",
+        "published_date": "Sat, 19 Dec 2026 12:07:59 GMT",
+        "summary": "THE JOURNEY IS THE DESTINATION",
+        "access": "open",
         "support_url": "https://morganbuchanan.substack.com/",
         "support_label": "Support this writer",
         "archive": false,
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       }
     ],
     "history": [
       {
         "source": "Seriously Medieval",
         "author": "Cassie Beyer",
-        "title": "The Middle Ages and It’s Awkward Relationship with “Western Civilization”",
-        "url": "https://middleagedhistorian.substack.com/p/the-middle-ages-and-its-awkward-relationship",
-        "published_date": "Thu, 10 Dec 2026 15:01:49 GMT",
-        "summary": "Our Foundations are More than Just Greece and Rome",
+        "title": "Desperate Emperors Make Desperately Weird Coins",
+        "url": "https://middleagedhistorian.substack.com/p/desperate-emperors-make-desperately",
+        "published_date": "Mon, 30 Nov 2026 16:07:58 GMT",
+        "summary": "Gallic Emperor Tetricus doesn&#8217;t bother making his coins round.",
         "archive": false,
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       },
       {
         "source": "Rogue Classicism",
-        "title": "RC Bulletin ~ December 13, 2026",
-        "url": "https://rogueclassicism.com/2026/12/13/rc-bulletin-december-13-2026/",
-        "published_date": "Sun, 13 Dec 2026 19:51:26 +0000",
+        "title": "RC Bulletin ~ December 18, 2026",
+        "url": "https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/",
+        "published_date": "Fri, 18 Dec 2026 18:14:07 +0000",
         "summary": null,
         "archive": false,
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       }
     ],
     "christianity": [
       {
         "source": "Quid Amo",
-        "title": "Checking In, Catching Up",
-        "url": "https://jameskasmith.substack.com/p/checking-in-catching-up",
-        "published_date": "Tue, 28 Apr 2026 02:42:56 GMT",
-        "summary": "Notes from the road, halfway through book tour",
+        "title": "Re-reading my reading of Charles Taylor",
+        "url": "https://jameskasmith.substack.com/p/re-reading-my-reading-of-charles",
+        "published_date": "Mon, 14 Dec 2026 22:39:01 GMT",
+        "summary": "A new preface for the Korean edition of HOW (NOT) TO BE SECULAR",
         "access": "open",
         "archive": false,
         "author": "James K.A. Smith",
         "support_url": "https://jameskasmith.substack.com/",
         "support_label": "Support this writer",
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       },
       {
         "source": "Process This",
-        "title": "The Big Questions of Social Ethics with Cornel West & Gary Dorrien",
-        "url": "https://processthis.substack.com/p/the-big-questions-of-social-ethics-679",
-        "published_date": "Thu, 10 Dec 2026 15:27:57 GMT",
-        "summary": "plus Theology Beer Camp 2027 announcement",
+        "title": "An Incarnation Celebration: Your Christology Questions",
+        "url": "https://processthis.substack.com/p/an-incarnation-celebration-your-christology-39d",
+        "published_date": "Fri, 18 Dec 2026 17:42:48 GMT",
+        "summary": "Process This Substack with Tripp Fuller",
         "access": "open",
         "archive": false,
         "author": "Tripp Fuller",
         "support_url": "https://processthis.substack.com/",
         "support_label": "Support this writer",
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       },
       {
         "source": "Intertextual Bible",
-        "title": "Does 1 Maccabees Present Itself Fulfilling Israel's Future?",
-        "url": "https://intertextualbible.substack.com/p/does-1-maccabees-present-itself-fulfilling",
-        "published_date": "Sun, 08 Nov 2026 05:32:58 GMT",
-        "summary": "Describing Simon's Rule through the Hebrew Bible’s Image of Peace",
+        "title": "The Babylonian Wisdom of Proverbs",
+        "url": "https://intertextualbible.substack.com/p/the-babylonian-wisdom-of-proverbs",
+        "published_date": "Mon, 14 Dec 2026 09:14:42 GMT",
+        "summary": "What Makes a Wise King, and a Wise God?",
         "access": "open",
         "archive": false,
         "support_url": "https://intertextualbible.substack.com/",
         "support_label": "Support this writer",
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       }
     ],
     "esoterica": [
       {
         "source": "Benebell Wen",
         "author": "Benebell Wen",
-        "title": "Tendai-Student Eishin Adak and Appointing Yourself a Religious Gatekeeper",
-        "url": "https://benebellwen.com/2026/10/25/tendai-student-eishin-adak-gatekeeping/",
-        "published_date": "Sun, 25 Oct 2026 18:21:22 +0000",
+        "title": "2027 Forecasts & Horoscopes: Year of the Fire Goat",
+        "url": "https://benebellwen.com/2026/12/17/2027-forecasts/",
+        "published_date": "Thu, 17 Dec 2026 20:38:14 +0000",
         "summary": null,
         "archive": false,
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       },
       {
         "source": "The Digital Ambler",
         "author": "Sam Block",
-        "title": "Gathering on the Way: Why Groups are Set Up Like That",
-        "url": "https://digitalambler.com/2026/12/12/gathering-on-the-way-why-groups-are-set-up-like-that/",
-        "published_date": "Sat, 12 Dec 2026 16:36:55 +0000",
+        "title": "Gathering on the Way: The Pompless Gleam of Old Things Made New",
+        "url": "https://digitalambler.com/2026/12/18/gathering-on-the-way-the-pompless-gleam-of-old-things-made-new/",
+        "published_date": "Fri, 18 Dec 2026 16:36:36 +0000",
         "summary": null,
         "archive": false,
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       },
       {
         "source": "Goêteia",
         "author": "Frater Acher",
-        "title": "A Conjuration of Sekhmet",
-        "url": "https://goeteia.com/lore/a-conjuration-of-sekhmet",
+        "title": "Nature, Nurture, Venture, Conjure.",
+        "url": "https://goeteia.com/lore/nature-nurture-venture-conjure",
         "published_date": null,
         "summary": null,
         "archive": false,
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       }
     ]
   }
